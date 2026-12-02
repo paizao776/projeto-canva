@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobilidade Urbana: Vídeo, Pesquisa e Guia PDF</title>
+    <meta name="description"
+        content="Assista ao vídeo sobre mobilidade urbana, responda à pesquisa rápida e baixe o guia completo em PDF.">
+    <!-- Atualize com a URL pública do seu GitHub Pages -->
+    <link rel="canonical" href="https://seu-usuario.github.io/projeto-mobilidade/">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .canva-embed-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-top: 56.25%;
+            box-shadow: 0 2px 8px 0 rgba(63, 69, 81, 0.16);
+            margin: 1.6em 0 0.9em;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .canva-embed-wrapper iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: none;
+        }
+
+        .form-section {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f0f7ff;
+            border-radius: 8px;
+            border-left: 4px solid #0066cc;
+        }
+
+        .form-section p {
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .form-iframe-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 640 / 468;
+            background: #fff;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .form-iframe-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 480px) {
+            .form-iframe-wrapper {
+                aspect-ratio: auto;
+                height: 520px;
+            }
+        }
+
+        .cta-button {
+            display: inline-block;
+            width: 100%;
+            padding: 15px 25px;
+            background: #0066cc;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 5px;
+            font-size: 1.1rem;
+        }
+
+        .cta-button:hover {
+            background: #0052a3;
+        }
+
+        .cookie-modal {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            border: 1px solid #ddd;
+        }
+
+        .cookie-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .cookie-btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-accept {
+            background: #0066cc;
+            color: #fff;
+        }
+
+        .btn-reject {
+            background: #e0e0e0;
+            color: #333;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Venha conhecer a FootZone</h1>
+
+        <div class="canva-embed-wrapper">
+            <iframe loading="lazy" src="https://www.canva.com/design/DAHcm6S2_bI/bsd8yUEqTwyZ_lqL844RZg/watch?embed"
+                allowfullscreen="allowfullscreen" allow="fullscreen" title="Vídeo: Mobilidade Urbana">
+            </iframe>
+        </div>
+
+        <div class="form-section">
+            <p>Gostou do vídeo?</p>
+            <div class="form-iframe-wrapper">
+                <iframe
+                    src="https://docs.google.com/forms/d/e/1FAIpQLSc5Mm7E5VCnGyDtGRVwjQ0roIDxBsLPXrEiuLc-HF_4GPd97A/viewform?usp=publish-editor"
+                    frameborder="0" marginheight="0" marginwidth="0" title="Pesquisa sobre o vídeo">
+                    Carregando...
+                </iframe>
+            </div>
+        </div>
+
+        <a href="pdf/guia-mobilidade.pdf" class="cta-button" target="_blank" rel="noopener">
+            Abrir Guia de Mobilidade (PDF)
+        </a>
+
+        <div class="footer">
+            <p>
+                &copy; 2026 Projeto Mobilidade Urbana &middot;
+                <a href="politica-de-privacidade.html">Política de Privacidade</a>
+            </p>
+        </div>
+    </div>
+
+    <div id="cookieModal" class="cookie-modal">
+        <p>
+            <strong>Respeitamos sua privacidade.</strong> Utilizamos cookies apenas para melhorar sua experiência.
+            Nenhum dado sensível é coletado.
+        </p>
+        <div class="cookie-buttons">
+            <button type="button" class="cookie-btn btn-reject" onclick="fecharModal()">Rejeitar</button>
+            <button type="button" class="cookie-btn btn-accept" onclick="fecharModal()">Aceitar</button>
+        </div>
+    </div>
+
+    <script>
+        function fecharModal() {
+            document.getElementById('cookieModal').classList.add('hidden');
+        }
+    </script>
+</body>
+
+</html>
